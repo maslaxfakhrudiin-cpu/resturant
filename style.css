@@ -304,13 +304,13 @@ body{
 
 }
 .product-img {
-    width: 180px;
-    height: 180px;
+    width: 150px;
+    height: 150px;
     border-radius: 6px;
 }
 .bg-product {
     background-color: antiquewhite;
-    width: 200px;
+    width: 150px;
     padding: 4px;
     border-radius: 6px;
 }
